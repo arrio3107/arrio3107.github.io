@@ -249,6 +249,27 @@
         }
       ]
     },
+    docu: {
+      label: "고려인 청소년 다큐",
+      sub: "2025 · 안산 YWCA 고려인 청소년 프로젝트 · 스틸 3장",
+      items: [
+        {
+          src: "assets/works/docu-still-2.jpg",
+          alt: "고려인 청소년 다큐멘터리 스틸 — 실내 공간을 나란히 걸어가는 청소년들의 뒷모습",
+          caption: "스틸 1 · 함께 걷던 길"
+        },
+        {
+          src: "assets/works/docu-still-1.jpg",
+          alt: "고려인 청소년 다큐멘터리 스틸 — 'Y-틴 고려인 청소년 함께 하는 활동' 글자가 붙은 화이트보드",
+          caption: "스틸 2 · Y-틴 고려인 청소년 함께 하는 활동"
+        },
+        {
+          src: "assets/works/docu-still-3.jpg",
+          alt: "고려인 청소년 다큐멘터리 스틸 — 파란 하늘을 배경으로 뻗은 은행나무 가지와 잎",
+          caption: "스틸 3 · 은행잎 사이로"
+        }
+      ]
+    },
     studio: {
       label: "스튜디오 포토",
       sub: "2026.10 · 인물 화보 3장",

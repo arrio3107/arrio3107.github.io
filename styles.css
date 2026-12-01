@@ -563,6 +563,8 @@ img, svg { display: block; max-width: 100%; }
 .work-card-reckoff { cursor: zoom-in; }
 .work-card-lovebattle { cursor: zoom-in; }
 .work-card-lovebattle .card-link { cursor: pointer; }
+.work-card-docu { cursor: zoom-in; }
+.work-card-docu .card-link { cursor: pointer; }
 
 /* instagram wide card */
 .card-wide {
