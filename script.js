@@ -306,14 +306,14 @@
       sub: "2026.10 · 인물 화보 3장",
       items: [
         {
-          src: "assets/works/studio-photo-2.jpg",
-          alt: "스튜디오 인물 화보 — 의자에 기대어 정면을 바라보는 인물",
-          caption: "화보 1 · 의자에 기대어"
-        },
-        {
           src: "assets/works/studio-photo-3.jpg",
           alt: "스튜디오 인물 화보 — 정면을 바라보며 서 있는 전신",
-          caption: "화보 2 · 정면 전신"
+          caption: "화보 1 · 정면 전신"
+        },
+        {
+          src: "assets/works/studio-photo-2.jpg",
+          alt: "스튜디오 인물 화보 — 의자에 기대어 정면을 바라보는 인물",
+          caption: "화보 2 · 의자에 기대어"
         },
         {
           src: "assets/works/studio-photo-1.jpg",
@@ -327,14 +327,14 @@
       sub: "2026.08 · 야외 스냅 3장",
       items: [
         {
-          src: "assets/works/snap-photo-3.jpg",
-          alt: "야외 스냅 — 비 온 뒤 물가에서 바람에 머리카락이 날리는 인물",
-          caption: "스냅 1 · 바람 부는 물가"
-        },
-        {
           src: "assets/works/snap-photo-1.jpg",
           alt: "야외 스냅 — 물보라가 흩날리는 물가에서 활짝 웃는 인물",
-          caption: "스냅 2 · 물보라 속에서"
+          caption: "스냅 1 · 물보라 속에서"
+        },
+        {
+          src: "assets/works/snap-photo-3.jpg",
+          alt: "야외 스냅 — 비 온 뒤 물가에서 바람에 머리카락이 날리는 인물",
+          caption: "스냅 2 · 바람 부는 물가"
         },
         {
           src: "assets/works/snap-photo-2.jpg",
