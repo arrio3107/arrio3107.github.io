@@ -186,6 +186,27 @@
         }
       ]
     },
+    lovebattle: {
+      label: "《러브앤드배틀》",
+      sub: "2026.02 · 스틸 · 포스터 3장",
+      items: [
+        {
+          src: "assets/works/lovebattle-still-2.jpg",
+          alt: "《러브앤드배틀》 스틸 — 밤거리에서 셀피를 찍는 두 사람",
+          caption: "스틸 1 · 밤거리의 셀피"
+        },
+        {
+          src: "assets/works/lovebattle-still-1.jpg",
+          alt: "《러브앤드배틀》 스틸 — 문가에서 마주 본 두 사람",
+          caption: "스틸 2 · 마주 본 두 사람"
+        },
+        {
+          src: "assets/works/lovebattle-poster.jpg",
+          alt: "《러브앤드배틀》 포스터 — 러브앤드배틀 LOVE AND BATTLE 타이틀과 출연자 다섯 명",
+          caption: "포스터 · 러브앤드배틀 Love and Battle"
+        }
+      ]
+    },
     haema: {
       label: "《해마》",
       sub: "스틸 · 포스터 3장",
