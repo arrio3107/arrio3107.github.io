@@ -269,6 +269,27 @@
           caption: "화보 3 · 기울인 포즈"
         }
       ]
+    },
+    snap: {
+      label: "외부 스냅 포토",
+      sub: "2026.08 · 야외 스냅 3장",
+      items: [
+        {
+          src: "assets/works/snap-photo-3.jpg",
+          alt: "야외 스냅 — 비 온 뒤 물가에서 바람에 머리카락이 날리는 인물",
+          caption: "스냅 1 · 바람 부는 물가"
+        },
+        {
+          src: "assets/works/snap-photo-1.jpg",
+          alt: "야외 스냅 — 물보라가 흩날리는 물가에서 활짝 웃는 인물",
+          caption: "스냅 2 · 물보라 속에서"
+        },
+        {
+          src: "assets/works/snap-photo-2.jpg",
+          alt: "야외 스냅 — 비에 젖은 야외 계단에 앉아 있는 인물을 위에서 내려다본 구도",
+          caption: "스냅 3 · 젖은 계단"
+        }
+      ]
     }
   };
 
