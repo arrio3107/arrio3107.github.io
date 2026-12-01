@@ -560,6 +560,7 @@ img, svg { display: block; max-width: 100%; }
 /* the whole card opens the gallery; links keep their own path */
 .work-card-ourname { cursor: zoom-in; }
 .work-card-ourname .card-link { cursor: pointer; }
+.work-card-reckoff { cursor: zoom-in; }
 
 /* instagram wide card */
 .card-wide {

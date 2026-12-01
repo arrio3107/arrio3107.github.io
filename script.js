@@ -165,6 +165,27 @@
 
   /* ── 작업물 갤러리 (라이트박스) ─────────────────────── */
   var galleries = {
+    reckoff: {
+      label: "《렉오프키스온》",
+      sub: "2026.08 · 스틸 3장",
+      items: [
+        {
+          src: "assets/works/reckoff-still-2.jpg",
+          alt: "《렉오프키스온》 스틸 — 조명을 받은 인물의 옆얼굴, 뒤로 스튜디오 모니터",
+          caption: "스틸 1 · 스튜디오의 옆얼굴"
+        },
+        {
+          src: "assets/works/reckoff-still-1.jpg",
+          alt: "《렉오프키스온》 스틸 — 유리 부스 안에서 마주 선 두 사람, 한 사람은 종이컵을, 한 사람은 대본과 헤드폰을 들고 있다",
+          caption: "스틸 2 · 부스에서 마주 선 두 사람"
+        },
+        {
+          src: "assets/works/reckoff-still-3.jpg",
+          alt: "《렉오프키스온》 스틸 — 컨트롤룸에서 의자에 앉은 사람에게 다가가 허리를 굽힌 사람",
+          caption: "스틸 3 · 컨트롤룸"
+        }
+      ]
+    },
     haema: {
       label: "《해마》",
       sub: "스틸 · 포스터 3장",
