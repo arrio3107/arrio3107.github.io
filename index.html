@@ -102,19 +102,19 @@
             </div>
           </article>
 
-          <article class="card work-card reveal">
-            <div class="shot" aria-hidden="true">
+          <article class="card work-card work-card-haema reveal">
+            <button class="shot shot-photo" type="button" data-gallery="haema" aria-haspopup="dialog" aria-controls="workLightbox" aria-label="《해마》 스틸과 포스터 3장 크게 보기">
+              <img src="assets/works/haema-still-1.jpg" alt="단편영화 《해마》 스틸 — 밤 골목에 서 있는 교복 차림의 인물" width="1600" height="900" loading="lazy" decoding="async">
               <span class="shot-tag">단편영화</span>
-              <span class="shot-word">해마</span>
-              <span class="shot-note">영상 · 링크 업데이트 예정</span>
-            </div>
+              <span class="shot-count">스틸 · 포스터 3장</span>
+            </button>
             <div class="card-body">
               <div class="card-top">
                 <h3>해마</h3>
                 <span class="chip">연출</span>
               </div>
-              <p class="card-meta">2025 · 제9회 충주단편영화제 초청</p>
-              <p class="card-desc">직접 연출한 단편영화로, 제9회 충주단편영화제에 초청되었습니다.</p>
+              <p class="card-meta">2024.04 · 단편영화 · 2025 제9회 충주단편영화제 초청</p>
+              <p class="card-desc">2024년 4월에 직접 연출한 단편영화로, 2025년 제9회 충주단편영화제에 초청되었습니다.</p>
             </div>
           </article>
 
@@ -166,19 +166,19 @@
             </div>
           </article>
 
-          <article class="card work-card reveal">
-            <div class="shot" aria-hidden="true">
+          <article class="card work-card work-card-photo reveal">
+            <button class="shot shot-photo is-portrait" type="button" data-gallery="studio" aria-haspopup="dialog" aria-controls="workLightbox" aria-label="스튜디오 포토 3장 크게 보기">
+              <img src="assets/works/studio-photo-2.jpg" alt="스튜디오 인물 화보 — 의자에 기대어 정면을 바라보는 인물" width="1143" height="1600" loading="lazy" decoding="async">
               <span class="shot-tag">포토</span>
-              <span class="shot-word">인물 · 현장</span>
-              <span class="shot-note">포토 업데이트 예정</span>
-            </div>
+              <span class="shot-count">화보 3장</span>
+            </button>
             <div class="card-body">
               <div class="card-top">
-                <h3>인물 · 현장 스틸</h3>
-                <span class="chip">사진</span>
+                <h3>스튜디오 포토</h3>
+                <span class="chip">포토그래퍼</span>
               </div>
-              <p class="card-meta">포토그래피</p>
-              <p class="card-desc">인물과 현장을 담은 스틸 작업입니다.</p>
+              <p class="card-meta">2026.10 · 인물 화보</p>
+              <p class="card-desc">스튜디오 조명으로 촬영한 인물 화보입니다.</p>
             </div>
           </article>
 
@@ -473,6 +473,41 @@
     <a class="to-top" href="#top">위로 <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
+
+<!-- ───────────────────────── 《해마》 스틸 · 포스터 갤러리 ───────────────────────── -->
+<div class="lightbox" id="workLightbox" role="dialog" aria-modal="true" aria-labelledby="workLbTitle" hidden>
+  <div class="lightbox-panel">
+    <div class="lightbox-head">
+      <p class="lightbox-title" id="workLbTitle"><span data-lb-title>《해마》</span><span class="lightbox-sub" data-lb-sub>스틸 · 포스터 3장</span></p>
+      <button class="lightbox-close" type="button" data-lb-close aria-label="갤러리 닫기">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button class="lightbox-nav is-prev" type="button" data-lb-prev aria-label="이전 이미지">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.5 5.5L8 12l6.5 6.5"></path>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img class="lightbox-img" data-lb-img alt="" decoding="async">
+        <figcaption class="lightbox-caption" data-lb-caption></figcaption>
+      </figure>
+
+      <button class="lightbox-nav is-next" type="button" data-lb-next aria-label="다음 이미지">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9.5 5.5L16 12l-6.5 6.5"></path>
+        </svg>
+      </button>
+    </div>
+
+    <p class="lightbox-count" data-lb-count aria-live="polite"></p>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

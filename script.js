@@ -163,6 +163,173 @@
     );
   });
 
+  /* ── 작업물 갤러리 (라이트박스) ─────────────────────── */
+  var galleries = {
+    haema: {
+      label: "《해마》",
+      sub: "스틸 · 포스터 3장",
+      items: [
+        {
+          src: "assets/works/haema-still-1.jpg",
+          alt: "《해마》 스틸 — 밤 골목에 서 있는 교복 차림의 인물",
+          caption: "스틸 1 · 밤 골목"
+        },
+        {
+          src: "assets/works/haema-still-2.jpg",
+          alt: "《해마》 스틸 — 푸른 조명 아래 랜턴이 켜진 옥상",
+          caption: "스틸 2 · 옥상의 랜턴"
+        },
+        {
+          src: "assets/works/haema-poster.jpg",
+          alt: "《해마》 포스터 — 벽돌담 앞을 걷는 두 인물과 해마 Hippocampus 타이틀",
+          caption: "포스터 · 해마 Hippocampus"
+        }
+      ]
+    },
+    studio: {
+      label: "스튜디오 포토",
+      sub: "2026.10 · 인물 화보 3장",
+      items: [
+        {
+          src: "assets/works/studio-photo-2.jpg",
+          alt: "스튜디오 인물 화보 — 의자에 기대어 정면을 바라보는 인물",
+          caption: "화보 1 · 의자에 기대어"
+        },
+        {
+          src: "assets/works/studio-photo-3.jpg",
+          alt: "스튜디오 인물 화보 — 정면을 바라보며 서 있는 전신",
+          caption: "화보 2 · 정면 전신"
+        },
+        {
+          src: "assets/works/studio-photo-1.jpg",
+          alt: "스튜디오 인물 화보 — 옆으로 기울인 상반신",
+          caption: "화보 3 · 기울인 포즈"
+        }
+      ]
+    }
+  };
+
+  var lb = doc.getElementById("workLightbox");
+
+  if (lb) {
+    var lbImg = lb.querySelector("[data-lb-img]");
+    var lbCaption = lb.querySelector("[data-lb-caption]");
+    var lbTitle = lb.querySelector("[data-lb-title]");
+    var lbSub = lb.querySelector("[data-lb-sub]");
+    var lbCount = lb.querySelector("[data-lb-count]");
+    var lbPrev = lb.querySelector("[data-lb-prev]");
+    var lbNext = lb.querySelector("[data-lb-next]");
+    var lbClose = lb.querySelector("[data-lb-close]");
+    var active = null;
+    var index = 0;
+    var opener = null;
+
+    var render = function () {
+      if (!active) return;
+      var item = active.items[index];
+      lbImg.src = item.src;
+      lbImg.alt = item.alt;
+      lbCaption.textContent = item.caption;
+      lbCount.textContent = index + 1 + " / " + active.items.length;
+      if (lbTitle) lbTitle.textContent = active.label;
+      if (lbSub) lbSub.textContent = active.sub;
+    };
+
+    var openGallery = function (key, trigger) {
+      var gallery = galleries[key];
+      if (!gallery) return;
+      active = gallery;
+      index = 0;
+      opener = trigger || doc.activeElement;
+      render();
+      lb.hidden = false;
+      doc.documentElement.classList.add("no-scroll");
+      gallery.items.forEach(function (item) {
+        var pre = new Image();
+        pre.src = item.src;
+      });
+      window.setTimeout(function () {
+        if (lbClose) lbClose.focus();
+      }, 30);
+    };
+
+    var closeGallery = function () {
+      if (lb.hidden) return;
+      lb.hidden = true;
+      doc.documentElement.classList.remove("no-scroll");
+      active = null;
+      if (opener && typeof opener.focus === "function") opener.focus();
+    };
+
+    var step = function (delta) {
+      if (!active) return;
+      var total = active.items.length;
+      index = (index + delta + total) % total;
+      render();
+    };
+
+    doc.addEventListener("click", function (event) {
+      var trigger = event.target.closest ? event.target.closest("[data-gallery]") : null;
+      if (!trigger) return;
+      event.preventDefault();
+      openGallery(trigger.getAttribute("data-gallery"), trigger);
+    });
+
+    lb.addEventListener("click", function (event) {
+      if (event.target === lb) return closeGallery();
+      if (event.target.closest("[data-lb-close]")) return closeGallery();
+      if (event.target.closest("[data-lb-prev]")) return step(-1);
+      if (event.target.closest("[data-lb-next]")) return step(1);
+    });
+
+    doc.addEventListener("keydown", function (event) {
+      if (lb.hidden) return;
+      var key = event.key;
+      if (key === "Escape") {
+        event.preventDefault();
+        return closeGallery();
+      }
+      if (key === "ArrowLeft") {
+        event.preventDefault();
+        return step(-1);
+      }
+      if (key === "ArrowRight") {
+        event.preventDefault();
+        return step(1);
+      }
+      if (key !== "Tab") return;
+
+      // keep focus inside the dialog while it is open
+      var focusables = Array.prototype.slice
+        .call(lb.querySelectorAll("button, [href], [tabindex]:not([tabindex='-1'])"))
+        .filter(function (el) { return el.offsetParent !== null; });
+      if (!focusables.length) return;
+      var first = focusables[0];
+      var last = focusables[focusables.length - 1];
+      if (event.shiftKey && doc.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && doc.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+
+    // swipe on touch devices
+    var touchX = null;
+    lb.addEventListener("touchstart", function (event) {
+      touchX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    lb.addEventListener("touchend", function (event) {
+      if (touchX === null) return;
+      var dx = event.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) < 46) return;
+      step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+  }
+
   /* ── smooth anchor scroll (fallback for older engines) ─ */
   if (!("scrollBehavior" in doc.documentElement.style)) {
     doc.addEventListener("click", function (event) {

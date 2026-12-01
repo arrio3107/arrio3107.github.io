@@ -33,19 +33,24 @@
 - **이력 항목**: `#history` 안 `.timeline` 의 `<li>` 를 복사해 연도를 바꿉니다.
 - **연락처**: `#contact` 의 `href`(`tel:`, `mailto:`)와 `data-copy` 값을 함께 바꿔 주세요.
 
-## 썸네일 넣기
+## 썸네일 · 갤러리
 
-지금은 작업물에 실제 이미지 대신 글자로 된 자리표시가 들어 있습니다.
-썸네일이 준비되면 `.shot` 안쪽을 아래처럼 바꾸면 됩니다.
+작업물 썸네일 이미지는 `assets/works/` 폴더에 있습니다.
+《해마》(`haema-still-1.jpg`, `haema-still-2.jpg`, `haema-poster.jpg`)와
+스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)는 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
 
 ```html
-<div class="shot" aria-hidden="true">
-  <img src="images/love-and-battle.jpg" alt="">
-  <span class="shot-tag">웹예능</span>
-</div>
+<button class="shot shot-photo" type="button" data-gallery="haema" aria-haspopup="dialog" aria-controls="workLightbox" aria-label="《해마》 스틸과 포스터 3장 크게 보기">
+  <img src="assets/works/haema-still-1.jpg" alt="">
+  <span class="shot-tag">단편영화</span>
+  <span class="shot-count">스틸 · 포스터 3장</span>
+</button>
 ```
 
-`styles.css` 에 `.shot img` 용 규칙이 이미 들어 있어서, `img` 만 넣으면 카드 비율에 맞춰 잘립니다.
+`styles.css` 의 `.shot img` 규칙이 카드 비율(16:10)에 맞춰 잘라 보여 주고,
+세로 사진은 `.shot-photo.is-portrait` 로 얼굴이 잘리지 않게 `object-position` 을 조정합니다.
+갤러리에 들어갈 이미지 목록은 `script.js` 의 `galleries` 객체에서 고칩니다.
+갤러리 모달 마크업은 `index.html` 맨 아래 `#workLightbox` 입니다.
 
 ## 참고
 
