@@ -325,12 +325,24 @@ img, svg { display: block; max-width: 100%; }
 }
 .card:hover .shot-word { color: rgba(190, 206, 165, 0.5); }
 
-/* works */
+/* works — 영상 · 비디오그래피 / 포토 두 묶음 */
 .work-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
+
+.work-group + .work-group { margin-top: 46px; }
+
+.work-group .group-head {
+  margin-bottom: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+
+.work-insta { margin-top: 22px; }
 
 .work-card { display: flex; flex-direction: column; }
 
@@ -1116,6 +1128,8 @@ html.no-scroll body { overflow: hidden; }
   .section-sub { margin-top: 6px; font-size: 13px; }
 
   .work-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .work-group + .work-group { margin-top: 34px; }
+  .work-group .group-head { margin-bottom: 13px; font-size: 14px; }
   .card-wide { flex-wrap: nowrap; }
   .ig-desc { font-size: 12px; }
 
