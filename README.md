@@ -39,6 +39,7 @@
 
 작업물 썸네일 이미지는 `assets/works/` 폴더에 있습니다.
 《해마》(`haema-still-1.jpg`, `haema-still-2.jpg`, `haema-poster.jpg`),
+《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`)와
 스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)는 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
 《우리의 이름》 카드는 카드의 아무 곳이나 눌러도 갤러리가 열리고, 카드 하단의 KMDb·예고편 링크는

@@ -573,6 +573,7 @@ img, svg { display: block; max-width: 100%; }
 .work-card-ourname { cursor: zoom-in; }
 .work-card-ourname .card-link { cursor: pointer; }
 .work-card-reckoff { cursor: zoom-in; }
+.work-card-joyful { cursor: zoom-in; }
 .work-card-lovebattle { cursor: zoom-in; }
 .work-card-lovebattle .card-link { cursor: pointer; }
 .work-card-docu { cursor: zoom-in; }

@@ -186,6 +186,37 @@
         }
       ]
     },
+    joyful: {
+      label: "《즐거운 나의》",
+      sub: "2026.07 · 단편영화 · 스틸 5장",
+      items: [
+        {
+          src: "assets/works/joyful-mine-1.jpg",
+          alt: "《즐거운 나의》 스틸 — 차 안에서 창밖의 물빛을 바라보는 인물",
+          caption: "스틸 1 · 차 안, 창밖의 물빛"
+        },
+        {
+          src: "assets/works/joyful-mine-2.jpg",
+          alt: "《즐거운 나의》 스틸 — 따뜻한 빛이 드는 창가에 앉아 옆얼굴을 보이는 인물",
+          caption: "스틸 2 · 창가의 옆얼굴"
+        },
+        {
+          src: "assets/works/joyful-mine-3.jpg",
+          alt: "《즐거운 나의》 스틸 — 새벽빛이 내려앉은 갯벌길에 홀로 서 있는 인물",
+          caption: "스틸 3 · 새벽 갯벌길"
+        },
+        {
+          src: "assets/works/joyful-mine-4.jpg",
+          alt: "《즐거운 나의》 스틸 — 어두운 방 안에서 낮게 몸을 숙인 인물",
+          caption: "스틸 4 · 방 안, 낮게 앉아"
+        },
+        {
+          src: "assets/works/joyful-mine-5.jpg",
+          alt: "《즐거운 나의》 스틸 — 새벽 물가 도로를 달리는 인물",
+          caption: "스틸 5 · 달리는 새벽길"
+        }
+      ]
+    },
     lovebattle: {
       label: "《러브앤드배틀》",
       sub: "2026.02 · 스틸 · 포스터 3장",
