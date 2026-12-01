@@ -186,6 +186,27 @@
         }
       ]
     },
+    ourname: {
+      label: "《우리의 이름》",
+      sub: "스틸 2장 · 포스터",
+      items: [
+        {
+          src: "assets/works/our-name-still-2.jpg",
+          alt: "《우리의 이름》 스틸 — 노을을 배경으로 마주 보고 서 있는 두 인물",
+          caption: "스틸 1 · 노을 앞의 두 사람"
+        },
+        {
+          src: "assets/works/our-name-still-1.jpg",
+          alt: "《우리의 이름》 스틸 — 바닷가에서 갈매기를 가리키는 학생들",
+          caption: "스틸 2 · 바닷가에서"
+        },
+        {
+          src: "assets/works/our-name-poster.jpg",
+          alt: "《우리의 이름》 포스터 — 교실에서 손을 든 학생들과 필름 라벨 위의 타이틀",
+          caption: "포스터 · 2025.11.26"
+        }
+      ]
+    },
     studio: {
       label: "스튜디오 포토",
       sub: "2026.10 · 인물 화보 3장",
@@ -271,6 +292,11 @@
     doc.addEventListener("click", function (event) {
       var trigger = event.target.closest ? event.target.closest("[data-gallery]") : null;
       if (!trigger) return;
+      // a link or copy button inside the card keeps its own action
+      if (event.target.closest("a, [data-copy]")) return;
+      // drag-selecting text inside a card should not pop the gallery open
+      var selection = doc.getSelection ? String(doc.getSelection()).trim() : "";
+      if (trigger.tagName !== "BUTTON" && selection.length > 0) return;
       event.preventDefault();
       openGallery(trigger.getAttribute("data-gallery"), trigger);
     });
